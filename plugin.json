@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "denote.database",
+  "name": "Database",
+  "version": "0.1.0",
+  "description": "Query note frontmatter and keep the results as tables.",
+  "publisher": {
+    "name": "Denote",
+    "url": "https://github.com/denote-io/denote-database"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/denote-io/denote-database",
+  "icon": "icon.svg",
+  "category": "knowledge-management",
+  "compatibility": {
+    "apiVersion": 1,
+    "minimumDenoteVersion": "1.1.14",
+    "maximumDenoteVersion": "2.0.0"
+  },
+  "permissions": [],
+  "entrypoint": "dist/index.js",
+  "documentation": "guide.md"
+}
